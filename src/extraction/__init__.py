@@ -1,0 +1,2 @@
+"""Medical data extraction."""
+

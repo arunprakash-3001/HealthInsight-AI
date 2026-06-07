@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+vectorstore/*
+!vectorstore/.gitkeep
+data/report_*.json
+
